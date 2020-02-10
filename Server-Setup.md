@@ -39,6 +39,11 @@ curl -sL https://deb.nodesource.com/setup_13.x | sudo -E bash -
 sudo apt-get install nodejs
 ```
 
+To build the frontend assets, run the following command in the project's root directory:
+```
+npm run build
+```
+
 ## Create MySQL database
 
 1. ```mysql -u root -p```
