@@ -81,7 +81,7 @@ So with this is mind; you need to make sure you run all ```composer``` and ```ph
 
 ### Setting up the CORE application
 
-0. ```cd D:/Code```
+0. ```cd D:/Code/Websites``` *(Change to wherever you're storing the code)*
 1. ```git clone https://github.com/tessify-org/CORE.git CORE```
 2. ```cd CORE```
 3. ```npm install```
