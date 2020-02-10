@@ -1,2 +1,9 @@
+# Tessify Core Wiki
+
 Welcome to the CORE wiki!
+
+## Installation instructions
+
+- [Setting up your local development environment](wiki/Development-Setup)
+- [Setting up the production server](wiki/Server-Setup)
 
