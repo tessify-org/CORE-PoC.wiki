@@ -12,8 +12,8 @@ and follow the instructions you'll find there.
 
 ### TLDR version
 
-- Install [https://www.virtualbox.org](VirtualBox)
-- Install [https://www.vagrantup.com/downloads.html](Vagrant)
+- Install [VirtualBox](https://www.virtualbox.org)
+- Install [Vagrant](https://www.vagrantup.com/downloads.html)
 - Run ```vagrant box add laravel/homestead```
 - ```git clone https://github.com/laravel/homestead.git ~/Homestead```
 - ```cd ~/Homestead```
