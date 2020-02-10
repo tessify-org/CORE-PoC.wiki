@@ -69,5 +69,15 @@ vagrant up
 
 12. To suspend the vm you run ```vagrant suspend```
 
+### Theory
+
+Now that we've setup homestead it's important to understand what's going on while developing a Laravel application.
+
+1. The codebase is located on your local system, which is synced to your VM as you update it. 
+2. The VM is running the server which is serving your application and is interpreting your code.
+3. The frontend assets are compiled on your local system and the compiled assets are synced to the VM.
+
+So with this is mind; you need to make sure you run all ```composer``` and ```php artisan``` commands in your VM and not on your local environment. All ```npm``` commands on the other hand do need to run on your local system.
+
 ### Setting up the CORE application
 
