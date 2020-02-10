@@ -7,7 +7,7 @@ We recommend using Vagrant and Homestead. It is also possible to install all dep
 ## Setting up Homestead
 
 Laravel has written a great guide to setup Homestead on your machine, so head over to 
-[https://cutt.ly/ZrGPNFv](Documentation) 
+[the Laravel Documentation](https://laravel.com/docs/6.x/homestead) 
 and follow the instructions you'll find there.
 
 ### TLDR version
