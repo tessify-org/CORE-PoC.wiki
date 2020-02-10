@@ -68,9 +68,10 @@ DB_PASSWORD=yourpassword
 
 ## Initialize the application
 
-1. ```php artisan key:generate```
-2. ```php artisan migrate --seed```
-3. ```php artisan storage:link```
+1. ```composer install```
+2. ```php artisan key:generate```
+3. ```php artisan migrate --seed```
+4. ```php artisan storage:link```
 
 ## Bare GIT repository
 
