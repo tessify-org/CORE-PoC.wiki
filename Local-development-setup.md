@@ -1,0 +1,73 @@
+# Installing the CORE locally
+
+We recommend using Vagrant and Homestead. It is also possible to install all dependencies locally. If that's the case with you these instructions will still apply but you'll be running all commands in the same environment instead of performing certain commands within the Homestead VM.
+
+> All instructions were written for a Windows environment in mind, alter commands to fit your environment
+
+## Setting up Homestead
+
+Laravel has written a great guide to setup Homestead on your machine, so head over to [https://laravel.com/docs/6.x/homestead](the Laravel documentation website) and follow the instructions you'll find there.
+
+### TLDR version
+
+- Install [https://www.virtualbox.org](VirtualBox)
+- Install [https://www.vagrantup.com/downloads.html](Vagrant)
+- Run ```vagrant box add laravel/homestead```
+- ```git clone https://github.com/laravel/homestead.git ~/Homestead```
+- ```cd ~/Homestead```
+- ```git checkout release```
+- ```bash init.sh``` on osx/linux OR ```init.bat``` on windows
+
+### Configuring homestead
+
+1. Open up your ```homestead.yaml``` file
+2. You want to map the ```/home/vagrant/websites``` directory to your local directory which contains the CORE application. In my case that's ```D:/Code/Websites```, so my ```folders``` entry in the ```homestead.yaml``` file looks like this:
+
+```
+folders:
+    - map: D:/Code/Websites
+      to: /home/vagrant/websites
+```
+
+3. Next you want to map the specific CORE website to the domain we'll be using for viewing/testing the application. In my case:
+
+```
+sites:
+    - map: core.test
+      to: /home/vagrant/websites/CORE/public
+```
+
+4. Next we want to setup a database so homestead will automatically create it for us:
+
+```
+databases:
+    - core
+```
+
+5. Save and close the homestead.yaml file
+6. Open up your ```hosts``` file. On windows it's located at ```C:/Windows/System32/drivers/etc``` and on linux it's ```/etc/hosts```.
+7. Add the following entry (or adjust it to whatever you've chosen in the previous steps):
+
+```
+192.168.10.10		core.test
+```
+
+8. That's it. Now it's time to start up homestead
+
+```
+cd ~/Homestead
+vagrant up
+```
+
+9. You can SSH into your machine by running ```vagrant ssh```
+
+10. Run ```exit``` from within the machine to exit like you normally would
+
+11. Everytime you update the Homestead.yaml file, you'll have to "provision" it. Vagrant will reboot and read your new configuration entries and apply them accordingly. To do this you'll have the following command:
+
+```vagrant provision``` or ```vagrant reload```
+
+12. To suspend the vm you run ```vagrant suspend```
+
+### Setting up the CORE application
+
