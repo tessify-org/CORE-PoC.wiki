@@ -78,3 +78,7 @@ DB_PASSWORD=yourpassword
 Easiest way to set up deployment to a remote server is to create a bare git repo on the server which you can push your code to directly from your development environment (or pipeline somewhere).
 
 [Check out this DigitalOcean guide on how to set this up](https://www.digitalocean.com/community/tutorials/how-to-set-up-automatic-deployment-with-git-with-a-vps).
+
+## Setting up Supervisor
+
+See [the Queues & Supervisor page](https://github.com/tessify-org/CORE/wiki/Queues-&-Supervisor) of the wiki for further instructions on how to make queues work.
