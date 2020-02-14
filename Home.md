@@ -6,4 +6,9 @@ Welcome to the CORE wiki!
 
 - [Setting up your local development environment](wiki/Development-Setup)
 - [Setting up the production server](wiki/Server-Setup)
+- [Setting up queues & Supervisor](wiki/Queues-&-Supervisor)
+
+## Troubleshooting
+
+- [Common Laravel errors](wiki/Common-Errors)
 
