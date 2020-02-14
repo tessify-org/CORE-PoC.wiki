@@ -103,3 +103,7 @@ DB_PASSWORD=secret
 10. ```php artisan storage:link```
 
 Done! The core website should now be running on core.test and a live-reload version should be available on http://localhost:3000 or whatever port you're proxying on (set this in webpack.mix.js).
+
+### Setting up the CORE queue workers
+
+See [the Queues & Supervisor page](https://github.com/tessify-org/CORE/wiki/Queues-&-Supervisor) of the wiki for further instructions on how to make queues work.
