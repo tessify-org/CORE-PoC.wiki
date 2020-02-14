@@ -16,4 +16,4 @@ sudo chgrp -R www-data storage bootstrap/cache
 sudo chmod -R ug+rwx storage bootstrap/cache
 ```
 
-## More errors & solutions to be added as they are encountered.
+### More errors & solutions to be added as they are encountered.
