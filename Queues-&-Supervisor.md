@@ -20,7 +20,8 @@ You want to install *Supervisor* on your production environment. The [Laravel Do
 1. ```sudo apt-get install supervisor```
 2. ```cd /etc/supervisor/conf.d```
 3. ```sudo nano core-worker.conf```
-4. ```
+4. 
+```
 [program:core-worker]
 process_name=%(program_name)s_%(process_num)02d
 command=php /path/to/app.com/artisan queue:work --tries=3
@@ -32,7 +33,8 @@ redirect_stderr=true
 stdout_logfile=/path/to/app.com/worker.log
 ```
 5. ```sudo nano core-email-worker.conf```
-6. ```
+6. 
+```
 [program:core-email-worker]
 process_name=%(program_name)s_%(process_num)02d
 command=php /path/to/app.com/artisan queue:work --queue=emails --tries=3
