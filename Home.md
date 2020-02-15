@@ -1,14 +1,3 @@
-# Tessify Core Wiki
+Welcome to the PoC Wiki.
 
-Welcome to the CORE wiki!
-
-## Installation instructions
-
-- [Setting up your local development environment](wiki/Development-Setup)
-- [Setting up the production server](wiki/Server-Setup)
-- [Setting up queues & Supervisor](wiki/Queues-&-Supervisor)
-
-## Troubleshooting
-
-- [Common Laravel errors](wiki/Common-Errors)
-
+Check out our [main repository](https://github.com/tessify-org/CORE) for the actual wiki.
